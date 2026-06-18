@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 700" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Espaço reservado para a foto de Marcia Martins">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#e8efe8"/>
+      <stop offset="0.55" stop-color="#cdd9cf"/>
+      <stop offset="1" stop-color="#8aa593"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.36" r="0.6">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="560" height="700" fill="url(#bg)"/>
+  <rect width="560" height="700" fill="url(#glow)"/>
+  <!-- silhueta sutil -->
+  <g fill="#5b7561" opacity="0.18">
+    <circle cx="280" cy="288" r="92"/>
+    <path d="M120 700c0-110 72-190 160-190s160 80 160 190z"/>
+  </g>
+  <g fill="none" stroke="#b08d4f" stroke-opacity="0.5" stroke-width="1.5">
+    <circle cx="280" cy="150" r="46"/>
+  </g>
+  <text x="280" y="158" font-family="Georgia, serif" font-size="34" font-weight="600"
+        fill="#2f4138" text-anchor="middle" letter-spacing="2">MM</text>
+  <text x="280" y="628" font-family="Georgia, serif" font-size="30" font-weight="600"
+        fill="#2f4138" text-anchor="middle">Marcia Martins</text>
+  <text x="280" y="660" font-family="Arial, sans-serif" font-size="14"
+        fill="#4a6354" text-anchor="middle" letter-spacing="3">FOTO DA PROFISSIONAL</text>
+</svg>
